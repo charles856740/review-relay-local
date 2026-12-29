@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+review-relay.json
+demo.json
+*.lock
+.relay-*
+.env
